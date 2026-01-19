@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>B13-A02-TechWave-main</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+      <nav>
+        <div class="brand">
+          <h2>Tech<span class="color">Wave</span></h2>
+        </div>
+        <ul class="menu">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Episode</a></li>
+          <li><a href="#">Host</a></li>
+        </ul>
+        <div class="cta">
+          <button class="btn">Subscribe <img src="./image/ArrowRight.png" alt="" /></button>
+        </div>
+      </nav>
+    </header>
+      <section class="custom-hero">
+        <div class="hero-bg"></div>
+        <div class="hero-centerpiece">
+          <img src="./assets/hero-circle.png" alt="Hero Circle" class="hero-circle" />
+          <img src="./assets/microphone.png" alt="Microphone" class="hero-mic" />
+          <span class="badge-new">NEW</span>
+        </div>
+        <h1 class="custom-hero-title">TechWave</h1>
+        <p class="custom-hero-subtitle">Your daily dose of tech insights, productivity hacks, and personal growth</p>
+        <div class="custom-hero-btns">
+          <a href="#" class="btn-spotify"><img src="./assets/spotify.png" alt="">Listen On Spotify</a>
+          <a href="#" class="btn-subscribe"><img src="./assets/message.png" alt="">Subscribe</a>
+        </div>
+      </section>
+      <section id="about-podcast" style="background: rgba(26, 11, 46, 1); color: #fff; padding: 60px 0; text-align: center;">
+        <h2 style="font-size: 3rem; font-weight: bold; margin-bottom: 30px;">About The Podcast</h2>
+        <p style="max-width: 700px; margin: 0 auto 20px;">TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.<br>
+        We break down complex topics into digestible insights, explore productivity strategies that actually work, and share stories of personal growth from industry leaders.</p><br>
+        <p>Join thousands of young professionals and tech enthusiasts who start their day with TechWave.</p>
+        <hr style="margin: 40px auto; width: 80%; border: 0; border-top: 1px solid #333;">
+        <div style="display: flex; justify-content: center; gap: 60px; flex-wrap: wrap; margin-top: 40px;">
+          <div>
+            <h3 style="color: #00ff7f; font-size: 2.5rem; font-weight: bold; margin-bottom: 0;">150K+</h3>
+            <p style="margin-top: 5px; font-size: 1rem; letter-spacing: 1px;">MONTHLY LISTENERS</p>
+          </div>
+          <div>
+            <h3 style="color: #00ff7f; font-size: 2.5rem; font-weight: bold; margin-bottom: 0;">200+</h3>
+            <p style="margin-top: 5px; font-size: 1rem; letter-spacing: 1px;">EPISODES PUBLISHED</p>
+          </div>
+          <div>
+            <h3 style="color: #00ff7f; font-size: 2.5rem; font-weight: bold; margin-bottom: 0;">4.9&#11088;</h3>
+            <p style="margin-top: 5px; font-size: 1rem; letter-spacing: 1px;">AVERAGE RATING</p>
+          </div>
+          <div>
+            <h3 style="color: #00ff7f; font-size: 2.5rem; font-weight: bold; margin-bottom: 0;">50+</h3>
+            <p style="margin-top: 5px; font-size: 1rem; letter-spacing: 1px;">INDUSTRY EXPERTS</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="service-box">
+        <div class="service-container">
+          <div class="section-heading">
+            <h1>Why Choose TechWave</h1>
+          </div>
+          <div class="service-box">
+            <div class="servive-card">
+              <img src="./assets/headphone.png" alt="">
+              <h3>Premium Audio Quality</h3>
+              <p>Experience crystal-clear sound with professional-grade recording equipment and expert audio engineering. Every episode is mastered for optimal listening across all devices and platforms.</p>
+            </div>
+            <div class="servive-card">
+              <img src="./assets/device.png" alt="">
+              <h3>Mobile Friendly</h3>
+              <p>Listen on the go with seamless mobile experience and offline downloads.</p>
+            </div>
+            <div class="servive-card">
+              <img src="./assets/location.png" alt="">
+              <h3>Global Community</h3>
+              <p>Connect with tech enthusiasts from over 120 countries worldwide.</p>
+            </div>
+            <div class="servive-card">
+              <img src="./image/icons8-interview-48.png" alt="">
+              <h3>Exclusive Interviews</h3>
+              <p>Get unprecedented access to industry titans, startup founders, and tech visionaries. Our host secures exclusive conversations you won't find anywhere else, diving deep into their journeys, failures, and success strategies.</p>
+            </div>
+            <div class="servive-card">
+              <img src="./assets/resource.png" alt="">
+              <h3>Rich Resources</h3>
+              <p>Access show notes, transcripts, and additional learning materials for every episode.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+        <section id="featured-episodes">
+          <div class="episodes-container">
+            <h2 class="episodes-title">Featured Episodes</h2>
+            <div class="episodes-grid">
+              <div class="episode-card">
+                <div class="episode-thumbnail">
+                  <video controls src="./video/Erika [German soldier love song][+English translation].mp4"></video>
+                  <div class="play-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+                  </div>
+                </div>
+                <div class="episode-info">
+                  <h3>The Future of AI in Everyday Life</h3>
+                  <p>Exploring how artificial intelligence is transforming our daily routines and what to expect in the next decade.</p>
+                  <span class="episode-duration"><img src="./assets/clock.png" alt=""> 42 min</span>
+                </div>
+              </div>
+              <div class="episode-card">
+                <div class="episode-thumbnail">
+                  <video controls src="./video/Gryffin - Just For A Moment ft. Iselin.mp4"></video>
+                  <div class="play-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+                  </div>
+                </div>
+                <div class="episode-info">
+                  <h3>Building Better Habits for Remote Work</h3>
+                  <p>Practical strategies for staying productive and maintaining work-life balance in a remote environment.</p>
+                  <span class="episode-duration"><img src="./assets/clock.png" alt=""> 35 min</span>
+                </div>
+              </div>
+              <div class="episode-card">
+                <div class="episode-thumbnail">
+                  <video controls src="./video/Xiao Feng Feng - Learn To Meow (小潘潘 - 學貓叫) OFFICIAL MV.mkv"></video>
+                  <div class="play-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+                  </div>
+                </div>
+                <div class="episode-info">
+                  <h3>Career Growth in Tech: A Roadmap</h3>
+                  <p>Expert advice on navigating your tech career from junior developer to senior leadership roles.</p>
+                  <span class="episode-duration"><img src="./assets/clock.png" alt=""> 51 min</span>
+                </div>
+              </div>
+            </div>
+          </div>     
+        </section>
+        <section id="meet-host">
+          <div class="host-container">
+            <h2 class="host-title">Meet The Host</h2>
+            <div class="host-card">
+              <div class="host-image">
+                <img src="./assets/host.png" alt="Alex Kumar">
+              </div>
+              <div class="host-info">
+                <h3>Alex Kumar</h3>
+                <p>Tech entrepreneur, productivity expert, and lifelong learner. Alex has been in the tech industry for over 10 years, working with startups and Fortune 500 companies. Through TechWave, Alex shares insights from industry leaders and practical advice for anyone looking to grow in tech.</p>
+                <div class="host-socials">
+                  <a href="#" class="social-icon linkedin"><img src="./assets/linkedin.png" alt="LinkedIn"></a>
+                  <a href="#" class="social-icon twitter"><img src="./assets/twitter.png" alt="Twitter"></a>
+                  <a href="#" class="social-icon instagram"><img src="./assets/instagram.png" alt="Instagram"></a>
+                  <a href="#" class="social-icon youtube"><img src="./assets/youtube.png" alt="YouTube"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <footer class="site-footer">
+          <div class="footer-waves">
+            <div class="wave-left"></div>
+            <div class="wave-right"></div>
+          </div>
+          <div class="footer-content">
+            <h2 class="footer-logo">Tech<span>Wave</span></h2>
+            <div class="footer-links">
+              <a href="#" class="footer-link"><img src="./assets/spotify.png" alt=""> Spotify</a>
+              <a href="#" class="footer-link"><img src="./assets/apple-podcast.png" alt=""> Apple Podcasts</a>
+              <a href="#" class="footer-link"><img src="./assets/youtube.png" alt=""> YouTube</a>
+              <a href="#" class="footer-link"><img src="./assets/twitter.png" alt=""> Twitter</a>
+            </div>
+            <p class="footer-copyright">© 2026 TechWave Podcast. All rights reserved.</p>
+          </div>
+        </footer>
+
+        <!-- This script is taken from Google. First time try-->
+        <script>
+          document.querySelectorAll('.play-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+              const video = this.parentElement.querySelector('video');
+              if (video) {
+                video.play();
+                this.style.display = 'none';
+              }
+            });
+          });
+          document.querySelectorAll('.episode-thumbnail video').forEach(video => {
+            video.addEventListener('pause', function() {
+              this.parentElement.querySelector('.play-btn').style.display = 'flex';
+            });
+            video.addEventListener('ended', function() {
+              this.parentElement.querySelector('.play-btn').style.display = 'flex';
+            });
+          });
+        </script>
+         <!-- This script is taken from Google. First time try-->
+  </body>
+</html>
